@@ -29,18 +29,20 @@ Some of my favorite views, from far and near.
 <div class="photos-layout">
   <div>
     {% include figure.liquid loading="eager" path="assets/img/IMG_6944.jpeg" title="Image 1" class="img-fluid rounded z-depth-1" %}
-    {% include figure.liquid loading="eager" path="assets/img/photos-page/IMG_6944.jpeg" title="Statwork image" class="img-fluid rounded z-depth-1" %}
-    {% include figure.liquid loading="eager" path="assets/img/photos-page/IMG_6944.jpeg" title="Statwork image" class="img-fluid rounded z-depth-1" %}        
+    {% include figure.liquid loading="eager" path="assets/img/IMG_9374.jpeg" title="Image 4" class="img-fluid rounded z-depth-1" %}
+    {% include figure.liquid loading="eager" path="assets/img/IMG_9879.jpeg" title="Image 7" class="img-fluid rounded z-depth-1" %}
   </div>
   
   <div>
-    {% include figure.liquid loading="eager" path="assets/img/IMG_6944.jpeg" title="Image 1" class="img-fluid rounded z-depth-1" %}
-        {% include figure.liquid loading="eager" path="assets/img/photos-page/IMG_6944.jpeg" title="Statwork image" class="img-fluid rounded z-depth-1" %}
+    {% include figure.liquid loading="eager" path="assets/img/IMG_7108.jpeg" title="Image 2" class="img-fluid rounded z-depth-1" %}
+    {% include figure.liquid loading="eager" path="assets/img/IMG_9410.jpeg" title="Image 5" class="img-fluid rounded z-depth-1" %}
+    {% include figure.liquid loading="eager" path="assets/img/IMG_9891.jpeg" title="Image 8" class="img-fluid rounded z-depth-1" %}
   </div>
 
   <div>
-    {% include figure.liquid loading="eager" path="assets/img/IMG_6944.jpeg" title="Image 1" class="img-fluid rounded z-depth-1" %}
-        {% include figure.liquid loading="eager" path="assets/img/photos-page/IMG_6944.jpeg" title="Statwork image" class="img-fluid rounded z-depth-1" %}
+    {% include figure.liquid loading="eager" path="assets/img/IMG_9035.jpeg" title="Image 3" class="img-fluid rounded z-depth-1" %}
+    {% include figure.liquid loading="eager" path="assets/img/IMG_9827.jpeg" title="Image 6" class="img-fluid rounded z-depth-1" %}
+    {% include figure.liquid loading="eager" path="assets/img/IMG_9998.jpeg" title="Image 9" class="img-fluid rounded z-depth-1" %}
   </div>
 
 </div>
