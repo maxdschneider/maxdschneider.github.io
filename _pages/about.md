@@ -53,7 +53,7 @@ permalink: /
 
 <style>
   .social i {
-    font-size: 1.4em;
+    font-size: 5em;
   }
 </style>
 
@@ -66,9 +66,6 @@ permalink: /
   </a>
   <a href="https://scholar.google.com/citations?user={{ site.data.socials.scholar_userid }}" target="_blank" rel="noopener" aria-label="Google Scholar">
     <i class="ai ai-google-scholar"></i>
-  </a>
-  <a href="{{ site.data.socials.cv_pdf | relative_url }}" aria-label="CV">
-    <i class="fa-solid fa-file-pdf"></i>
   </a>
 </div>
 

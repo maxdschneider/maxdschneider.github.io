@@ -30,7 +30,7 @@ calendar: true
   <div>
     {% include figure.liquid loading="eager" path="assets/img/photos-page/IMG_6944.jpeg" title="Image 1" class="img-fluid rounded z-depth-1" %}
     {% include figure.liquid loading="eager" path="assets/img/photos-page/IMG_9374.jpeg" title="Image 4" class="img-fluid rounded z-depth-1" %}
-    {% include figure.liquid loading="eager" path="assets/img/photos-page/IMG_9879.jpeg" title="Image 7" class="img-fluid rounded z-depth-1" %}
+    {% include figure.liquid loading="eager" path="assets/img/photos-page/IMG_9827.jpeg" title="Image 7" class="img-fluid rounded z-depth-1" %}
   </div>
   
   <div>
@@ -41,7 +41,7 @@ calendar: true
 
   <div>
     {% include figure.liquid loading="eager" path="assets/img/photos-page/IMG_9035.jpeg" title="Image 3" class="img-fluid rounded z-depth-1" %}
-    {% include figure.liquid loading="eager" path="assets/img/photos-page/IMG_9827.jpeg" title="Image 6" class="img-fluid rounded z-depth-1" %}
+    {% include figure.liquid loading="eager" path="assets/img/photos-page/IMG_9879.jpeg" title="Image 6" class="img-fluid rounded z-depth-1" %}
     {% include figure.liquid loading="eager" path="assets/img/photos-page/IMG_9998.jpeg" title="Image 9" class="img-fluid rounded z-depth-1" %}
   </div>
 
