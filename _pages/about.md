@@ -26,7 +26,7 @@ permalink: /
 </style>
 
 <div markdown="1">
-<span style="font-size: 2.2em;">15+ years turning messy, high-stakes data into models and tools to improve user decision-making.</span> 
+<span style="font-size: 2.2em;">Max D. Schneider, PhD. 15+ years turning messy, high-stakes data into models and tools to improve user decision-making.</span> 
 </div>
 
 
@@ -53,7 +53,7 @@ permalink: /
 
 <style>
   .social i {
-    font-size: 5em;
+    font-size: 4em;
   }
 </style>
 

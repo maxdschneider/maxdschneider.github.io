@@ -30,7 +30,7 @@ calendar: true
 <div markdown="1">
 I am fascinated by how society addresses gargantuan risks on our planet using predictive models, forecasting, and decision support tools. In my 15+ years leading interdisciplinary research groups, I have advanced the science and communication of forecasting for earthquakes, hurricanes and climate change, improving decision-making for crisis response and preparedness. 
 
-I combine my deep statistical arsenal with a gusto for complex hazards data, building models that can quantify hazard and risk together with uncertainty. I also translate these risk metrics to make them relevant for stakeholders, designing visual products and software that can actually meet user needs. By weaving together training from the statistical, physical and social sciences, my work has shaped forecasting operations and tools to communicate risk for science agencies across the globe. 
+I use my deep statistical arsenal to build models that can address challenges in hazards data and reliably quantify risk and uncertainty. I also translate these risk metrics to make them relevant for stakeholders, designing visual products and software that can actually meet user needs. By weaving together training from the statistical, physical and social sciences, my work has shaped forecasting operations and tools to communicate risk for science agencies across the globe. 
 
 My [resume](https://maxdschneider.github.io/assets/pdf/Schneider-Resume-2026.pdf) has more details on my multidisciplinary training and experience.
 
