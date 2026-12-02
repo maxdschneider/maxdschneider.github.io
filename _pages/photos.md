@@ -8,5 +8,27 @@ calendar: true
 ---
 
 <div markdown="1">
-[in progress, check back soon]
+Some of my favorite views, from far and near.
+</div>
+
+<style>
+  .photos-layout {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    align-items: start;
+  }
+
+  @media (min-width: 768px) {
+    .photos-layout {
+      grid-template-columns: minmax(0, 6fr) minmax(0, 6fr);
+    }
+  }
+</style>
+
+<div class="photos-layout">
+  <div>
+    {% include figure.liquid loading="eager" path="assets/img/user-centered-aftershock-forecast-map.png" title="Statwork image" class="img-fluid rounded z-depth-1" %}
+        {% include figure.liquid loading="eager" path="assets/img/photos-page/IMG_6944.jpg" title="Statwork image" class="img-fluid rounded z-depth-1" %}
+  </div>
 </div>
