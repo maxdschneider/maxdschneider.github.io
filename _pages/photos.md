@@ -28,19 +28,19 @@ Some of my favorite views, from far and near.
 
 <div class="photos-layout">
   <section>
-    {% include figure.liquid loading="eager" path="assets/img/IMG_6944.jpg" title="Image 1" class="img-fluid rounded z-depth-1" %}
-        {% include figure.liquid loading="eager" path="assets/img/photos-page/IMG_6944.jpg" title="Statwork image" class="img-fluid rounded z-depth-1" %}
+    {% include figure.liquid loading="eager" path="assets/img/IMG_6944.jpeg" title="Image 1" class="img-fluid rounded z-depth-1" %}
+        {% include figure.liquid loading="eager" path="assets/img/photos-page/IMG_6944.jpeg" title="Statwork image" class="img-fluid rounded z-depth-1" %}
   </section>
 
   <section>
-    {% include figure.liquid loading="eager" path="assets/img/IMG_7108.jpg" title="Image 1" class="img-fluid rounded z-depth-1" %}
-        {% include figure.liquid loading="eager" path="assets/img/photos-page/IMG_6944.jpg" title="Statwork image" class="img-fluid rounded z-depth-1" %}
+    {% include figure.liquid loading="eager" path="assets/img/IMG_7108.jpeg" title="Image 1" class="img-fluid rounded z-depth-1" %}
+        {% include figure.liquid loading="eager" path="assets/img/photos-page/IMG_6944.jpeg" title="Statwork image" class="img-fluid rounded z-depth-1" %}
   </section>
   
   
   <section>
-    {% include figure.liquid loading="eager" path="assets/img/IMG_9035.jpg" title="Image 1" class="img-fluid rounded z-depth-1" %}
-        {% include figure.liquid loading="eager" path="assets/img/photos-page/IMG_6944.jpg" title="Statwork image" class="img-fluid rounded z-depth-1" %}
+    {% include figure.liquid loading="eager" path="assets/img/IMG_9035.jpeg" title="Image 1" class="img-fluid rounded z-depth-1" %}
+        {% include figure.liquid loading="eager" path="assets/img/photos-page/IMG_6944.jpeg" title="Statwork image" class="img-fluid rounded z-depth-1" %}
   </section>
 
 
