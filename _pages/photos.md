@@ -28,18 +28,19 @@ Some of my favorite views, from far and near.
 
 <div class="photos-layout">
   <div>
-    {% include figure.liquid loading="eager" path="assets/img/IMG_6944.jpg" title="Image 1" class="img-fluid rounded z-depth-1" %}
-        {% include figure.liquid loading="eager" path="assets/img/photos-page/IMG_6944.jpg" title="Statwork image" class="img-fluid rounded z-depth-1" %}
+    {% include figure.liquid loading="eager" path="assets/img/IMG_6944.jpeg" title="Image 1" class="img-fluid rounded z-depth-1" %}
+    {% include figure.liquid loading="eager" path="assets/img/photos-page/IMG_6944.jpeg" title="Statwork image" class="img-fluid rounded z-depth-1" %}
+    {% include figure.liquid loading="eager" path="assets/img/photos-page/IMG_6944.jpeg" title="Statwork image" class="img-fluid rounded z-depth-1" %}        
   </div>
   
   <div>
-    {% include figure.liquid loading="eager" path="assets/img/IMG_6944.jpg" title="Image 1" class="img-fluid rounded z-depth-1" %}
-        {% include figure.liquid loading="eager" path="assets/img/photos-page/IMG_6944.jpg" title="Statwork image" class="img-fluid rounded z-depth-1" %}
+    {% include figure.liquid loading="eager" path="assets/img/IMG_6944.jpeg" title="Image 1" class="img-fluid rounded z-depth-1" %}
+        {% include figure.liquid loading="eager" path="assets/img/photos-page/IMG_6944.jpeg" title="Statwork image" class="img-fluid rounded z-depth-1" %}
   </div>
 
   <div>
-    {% include figure.liquid loading="eager" path="assets/img/IMG_6944.jpg" title="Image 1" class="img-fluid rounded z-depth-1" %}
-        {% include figure.liquid loading="eager" path="assets/img/photos-page/IMG_6944.jpg" title="Statwork image" class="img-fluid rounded z-depth-1" %}
+    {% include figure.liquid loading="eager" path="assets/img/IMG_6944.jpeg" title="Image 1" class="img-fluid rounded z-depth-1" %}
+        {% include figure.liquid loading="eager" path="assets/img/photos-page/IMG_6944.jpeg" title="Statwork image" class="img-fluid rounded z-depth-1" %}
   </div>
 
 </div>
