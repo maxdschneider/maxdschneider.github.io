@@ -24,7 +24,7 @@ permalink: /visproj/user-centered-aftershock-forecast-products/
   
   <div class="statwork-layout">
   <div>
-  {% include figure.liquid loading="eager" path="assets/img/user-centered-aftershock-forecast-map.png"" title="User-centered forecast map" class="img-fluid rounded z-depth-1" %}
+  {% include figure.liquid loading="eager" path="assets/img/user-centered-aftershock-forecast-map.png" title="User-centered forecast map" class="img-fluid rounded z-depth-1" %}
 </div>
   
   <div markdown="1">
