@@ -8,7 +8,7 @@ nav_order: 7
 
 <div markdown="1">
 
-## Selected publications in statistical methods for earth sciences
+## Selected publications on statistical methods for earth sciences
 
 - **Schneider, M.**, Barall, M., Guttorp, P., Hardebeck, J., Michael, A. J., Page, M., & van der Elst, N. (2025). [Bayesian ETAS modeling for the Pacific Northwest: Uncovering effects of tectonic regimes, regional differences, and swarms on aftershock parameters](https://doi.org/10.1785/0120240249). *Bulletin of the Seismological Society of America, 115*(5), 2219–2236.
 
@@ -20,9 +20,9 @@ nav_order: 7
 
 - **Schneider, M.**, Clements, R., Rhoades, D., & Schorlemmer, D. (2014). [Likelihood- and residual-based evaluation of medium-term earthquake forecast models for California](https://doi.org/10.1093/gji/ggu178). *Geophysical Journal International, 198*(3), 1307–1318.
 
-## Selected publications in user-centered risk visualization
+## Selected publications on user-centered risk visualization
 
-- **Schneider, M.**, Wein, A., McBride, S. K., van der Elst, N., Becker, J. S., Castro, R., Diaz, M., Gonzalez-Huizar, H., Hardebeck, J., Michael, A. J., Mixco, L., and Page, M. (2026). [Tailor the Product for Its Use: Aftershock Forecast Graphics and Maps Designed Around User Needs](https://pubs.geoscienceworld.org/ssa/bssa/article/doi/10.1785/0120260137/799785/Tailor-the-Product-for-Its-Use-Aftershock-Forecast). *Bulletin of the Seismological Society of America*.
+- **Schneider, M.**, Wein, A., McBride, S. K., van der Elst, N., Becker, J. S., Castro, R., Diaz, M., Gonzalez-Huizar, H., Hardebeck, J., Michael, A. J., Mixco, L., and Page, M. (2026). [Tailor the product for its sse: Aftershock forecast graphics and maps designed around user needs](https://pubs.geoscienceworld.org/ssa/bssa/article/doi/10.1785/0120260137/799785/Tailor-the-Product-for-Its-Use-Aftershock-Forecast). *Bulletin of the Seismological Society of America*.
 
 - **Schneider, M.**, Wein, A., McBride, S. K., Artigas, B., Castro, R., Gonzalez-Huizar, H., Page, M. & van der Elst, N. (2026). [From user needs to design choices: A method for user-centered design of natural hazards visualizations](https://ascelibrary.org/doi/abs/10.1061/NHREFO.NHENG-2894). *Natural Hazards Review, 28(1)*, 105450.
 
