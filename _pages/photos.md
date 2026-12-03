@@ -8,7 +8,7 @@ calendar: true
 ---
 
 <div markdown="1">
-## Some of my favorite views, from far and near.
+## Some of my favorite recent views, from far and near.
 </div>
 
 <style>
